@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | WebCraft Studio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="loader-wrapper">
+        <div class="spinner-border text-primary" role="status"></div>
+    </div>
+
+    <div class="d-flex" id="wrapper">
+        <!-- Sidebar -->
+        <div class="" id="sidebar-wrapper">
+            <div
+                class="sidebar-heading text-center py-4 primary-text fs-4 fw-bold text-uppercase border-bottom border-secondary">
+                <i class="bi bi-code-square me-2"></i>WebCraft
+            </div>
+            <div class="list-group list-group-flush my-3">
+                <a href="client-dashboard.html"
+                    class="list-group-item list-group-item-action bg-transparent second-text fw-bold">
+                    <i class="bi bi-speedometer2 me-2"></i>Dashboard
+                </a>
+                <a href="client-projects.html"
+                    class="list-group-item list-group-item-action bg-transparent second-text fw-bold">
+                    <i class="bi bi-kanban me-2"></i>Projects
+                </a>
+                <a href="client-messages.html"
+                    class="list-group-item list-group-item-action bg-transparent second-text fw-bold">
+                    <i class="bi bi-chat-left-text me-2"></i>Messages <span class="badge bg-danger ms-auto">3</span>
+                </a>
+                <a href="invoice.html"
+                    class="list-group-item list-group-item-action bg-transparent second-text fw-bold">
+                    <i class="bi bi-receipt me-2"></i>Invoices
+                </a>
+                <a href="upload-files.html"
+                    class="list-group-item list-group-item-action bg-transparent second-text fw-bold">
+                    <i class="bi bi-cloud-upload me-2"></i>Files
+                </a>
+                <a href="client-profile.html"
+                    class="list-group-item list-group-item-action bg-transparent second-text active">
+                    <i class="bi bi-person me-2"></i>Profile
+                </a>
+                <a href="index.html"
+                    class="list-group-item list-group-item-action bg-transparent text-danger fw-bold mt-5">
+                    <i class="bi bi-box-arrow-left me-2"></i>Logout
+                </a>
+            </div>
+        </div>
+
+        <!-- Page Content -->
+        <div id="page-content-wrapper" style="width: 100%;">
+            <nav class="navbar navbar-expand-lg navbar-dark bg-transparent py-4 px-4 border-bottom border-secondary">
+                <div class="d-flex align-items-center">
+                    <i class="bi bi-list fs-2 text-primary me-3" id="menu-toggle" style="cursor: pointer;"></i>
+                    <h2 class="fs-4 m-0 fw-bold">Profile Settings</h2>
+                </div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle second-text fw-bold" href="#" id="navbarDropdown"
+                                role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <i class="bi bi-person-circle me-2"></i>John Doe
+                            </a>
+                            <ul class="dropdown-menu dropdown-menu-end dropdown-menu-dark bg-dark border-secondary"
+                                aria-labelledby="navbarDropdown">
+                                <li><a class="dropdown-item text-white" href="client-profile.html">Profile</a></li>
+                                <li><a class="dropdown-item text-white" href="#">Settings</a></li>
+                                <li>
+                                    <hr class="dropdown-divider border-secondary">
+                                </li>
+                                <li><a class="dropdown-item text-danger" href="index.html">Logout</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+            <div class="container-fluid px-4 py-4">
+                <div class="row">
+                    <div class="col-lg-4 mb-4">
+                        <div class="glass-card p-4 text-center">
+                            <div class="rounded-circle bg-primary mx-auto mb-3 d-flex align-items-center justify-content-center border border-4 border-dark"
+                                style="width: 120px; height: 120px;">
+                                <i class="bi bi-person display-1 text-white"></i>
+                            </div>
+                            <h4 class="fw-bold mb-1">John Doe</h4>
+                            <p class="text-muted">Solaris Inc.</p>
+                            <button class="btn btn-outline-light btn-sm mt-2">Change Avatar</button>
+                        </div>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="glass-card p-4">
+                            <h5 class="fw-bold text-white mb-4">Account Details</h5>
+                            <form>
+                                <div class="row mb-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label text-muted">First Name</label>
+                                        <input type="text"
+                                            class="form-control bg-transparent text-white border-secondary"
+                                            value="John">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label text-muted">Last Name</label>
+                                        <input type="text"
+                                            class="form-control bg-transparent text-white border-secondary" value="Doe">
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label text-muted">Email Address</label>
+                                    <input type="email" class="form-control bg-transparent text-white border-secondary"
+                                        value="john@solaris.com">
+                                </div>
+                                <div class="mb-4">
+                                    <label class="form-label text-muted">Company Name</label>
+                                    <input type="text" class="form-control bg-transparent text-white border-secondary"
+                                        value="Solaris Inc.">
+                                </div>
+
+                                <h5 class="fw-bold text-white mb-3 mt-5">Security</h5>
+                                <div class="mb-3">
+                                    <label class="form-label text-muted">Current Password</label>
+                                    <input type="password"
+                                        class="form-control bg-transparent text-white border-secondary">
+                                </div>
+                                <div class="row mb-4">
+                                    <div class="col-md-6">
+                                        <label class="form-label text-muted">New Password</label>
+                                        <input type="password"
+                                            class="form-control bg-transparent text-white border-secondary">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label text-muted">Confirm Password</label>
+                                        <input type="password"
+                                            class="form-control bg-transparent text-white border-secondary">
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary-gradient">Save Changes</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

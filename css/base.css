@@ -1,0 +1,121 @@
+/* ============================= */
+/*   WEBCRAFT PREMIUM BASE THEME */
+/* ============================= */
+
+:root {
+  --bg-main: #0b0f1f;
+  --bg-accent-1: #1e1b4b;
+  --bg-accent-2: #0f172a;
+
+  --bg-surface: rgba(255,255,255,0.06);
+  --bg-elevated: rgba(255,255,255,0.10);
+
+  --accent: #7c6cff;
+  --accent-soft: rgba(124,108,255,0.25);
+
+  --text-main: #f9fafb;
+  --text-muted: #a1a8c3;
+
+  --radius: 18px;
+  --transition: 0.25s ease;
+}
+
+/* ===== GLOBAL BACKGROUND ===== */
+
+html, body {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(124,108,255,0.25), transparent 40%),
+    radial-gradient(circle at 80% 0%, rgba(59,130,246,0.18), transparent 45%),
+    linear-gradient(180deg, var(--bg-accent-1), var(--bg-main));
+  color: var(--text-main);
+  font-family: "Inter", system-ui, sans-serif;
+  margin: 0;
+  scroll-behavior: smooth;
+  letter-spacing: 0.2px;
+}
+
+/* ===== TYPOGRAPHY ===== */
+
+h1,h2,h3,h4,h5 {
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+p {
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===== BUTTONS ===== */
+
+.btn-primary {
+  background: linear-gradient(135deg,#7c6cff,#9a8cff);
+  border: none;
+  color: white;
+  padding: 12px 22px;
+  border-radius: 12px;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(124,108,255,0.45);
+}
+
+/* ===== SECTIONS ===== */
+
+.section {
+  padding: 120px 0;
+  background: transparent !important;
+}
+
+/* ===== GLASS CARDS ===== */
+
+.card {
+  background: var(--bg-surface) !important;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: var(--radius);
+  backdrop-filter: blur(22px);
+  color: white;
+  transition: var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+}
+
+/* ===== BADGES ===== */
+
+.badge {
+  border-radius: 10px;
+  padding: 6px 12px;
+  font-weight: 500;
+}
+
+/* ===== HELPER CLASSES ===== */
+
+.glow-text {
+  text-shadow: 0 0 40px rgba(124,108,255,0.25);
+}
+
+.glass {
+  background: var(--bg-surface);
+  backdrop-filter: blur(18px);
+  border-radius: var(--radius);
+  border: 1px solid rgba(255,255,255,0.06);
+}
+/* ===== SOFT CONTENT SURFACE ===== */
+
+.section-soft {
+  background:
+    linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.01));
+  backdrop-filter: blur(10px);
+}

@@ -1,0 +1,40 @@
+.sidebar {
+  width: 240px;
+  min-height: 100vh;
+  background: rgba(0,0,0,0.35);
+  backdrop-filter: blur(22px);
+  padding: 24px;
+  position: fixed;
+  border-right: 1px solid rgba(255,255,255,0.06);
+}
+
+.sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  color: var(--text-muted);
+  transition: var(--transition);
+}
+
+.sidebar a:hover {
+  background: var(--accent-soft);
+  color: white;
+}
+
+.sidebar a.active {
+  background: var(--accent-soft);
+  color: white;
+}
+
+.dashboard-content {
+  margin-left: 260px;
+  padding: 40px;
+}
+
+.stat-card {
+  text-align: center;
+  font-size: 22px;
+  padding: 30px;
+}

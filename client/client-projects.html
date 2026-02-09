@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Projects</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<style>
+
+body {
+  background: linear-gradient(135deg,#0f172a,#020617);
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* sidebar same as dashboard */
+.sidebar {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  width: 240px;
+  height: calc(100vh - 40px);
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(18px);
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 12px;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background: rgba(6,182,212,0.25);
+  transform: translateX(6px);
+  box-shadow: 0 0 10px rgba(6,182,212,0.5);
+}
+
+.sidebar a.active {
+  background: rgba(6,182,212,0.35);
+  box-shadow: 0 0 15px rgba(6,182,212,0.6);
+}
+
+/* main */
+.main {
+  margin-left: 280px;
+  padding: 40px;
+}
+
+/* project card */
+.project-card {
+  background: rgba(255,255,255,0.07);
+  backdrop-filter: blur(14px);
+  border-radius: 18px;
+  padding: 25px;
+  transition: 0.4s;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 25px rgba(6,182,212,0.4);
+}
+
+.badge-status {
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.active { background:#22c55e; }
+.pending { background:#f59e0b; }
+.review { background:#3b82f6; }
+
+</style>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+
+<h4>Client Panel</h4>
+
+<a href="client-dashboard.html">
+<i class="fa-solid fa-house"></i> Dashboard
+</a>
+
+<a class="active" href="#">
+<i class="fa-solid fa-folder"></i> Projects
+</a>
+
+<a href="client-messages.html">
+<i class="fa-solid fa-message"></i> Messages
+</a>
+
+<a href="invoice.html">
+<i class="fa-solid fa-file-invoice"></i> Invoices
+</a>
+
+<a href="../public/index.html">
+<i class="fa-solid fa-right-from-bracket"></i> Logout
+</a>
+
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+<h2>My Projects</h2>
+<p class="opacity-75">Track progress of all your projects</p>
+
+<div class="row g-4 mt-3">
+
+<!-- PROJECT 1 -->
+<div class="col-md-6">
+<div class="project-card">
+
+<h5>Business Website</h5>
+<p>Service: Full Website Development</p>
+
+<span class="badge-status active">In Progress</span>
+
+<div class="progress mt-3">
+<div class="progress-bar bg-info" style="width:70%"></div>
+</div>
+
+<a href="project-details.html" class="btn btn-primary mt-3">
+View Details
+</a>
+
+
+</div>
+</div>
+
+<!-- PROJECT 2 -->
+<div class="col-md-6">
+<div class="project-card">
+
+<h5>Portfolio Website</h5>
+<p>Service: UI Design</p>
+
+<span class="badge-status review">Under Review</span>
+
+<div class="progress mt-3">
+<div class="progress-bar bg-info" style="width:50%"></div>
+</div>
+
+<a href="project-details.html" class="btn btn-primary mt-3">
+View Details
+</a>
+
+
+</div>
+</div>
+
+<!-- PROJECT 3 -->
+<div class="col-md-6">
+<div class="project-card">
+
+<h5>E-commerce Store</h5>
+<p>Service: Custom Development</p>
+
+<span class="badge-status pending">Pending</span>
+
+<div class="progress mt-3">
+<div class="progress-bar bg-info" style="width:20%"></div>
+</div>
+
+<a href="project-details.html" class="btn btn-primary mt-3">
+View Details
+</a>
+
+
+</div>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

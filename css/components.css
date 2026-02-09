@@ -1,0 +1,37 @@
+.card {
+  background: var(--bg-elevated);
+  backdrop-filter: blur(20px);
+  border-radius: var(--radius);
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 28px;
+  transition: var(--transition);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 40px rgba(0,0,0,0.45);
+}
+
+.badge-status {
+  padding: 6px 12px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.badge-active { background:#22c55e; }
+.badge-pending { background:#f59e0b; }
+.badge-complete { background:#3b82f6; }
+
+.progress {
+  height: 8px;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.1);
+}
+
+.glass {
+  background: var(--bg-surface);
+  backdrop-filter: blur(18px);
+  border-radius: var(--radius);
+  border: 1px solid rgba(255,255,255,0.06);
+}

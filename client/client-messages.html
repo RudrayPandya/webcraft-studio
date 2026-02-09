@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Messages</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<style>
+/* GLOBAL */
+body {
+  background: linear-gradient(135deg,#0f172a,#020617);
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* SIDEBAR – SAME AS PROJECTS PAGE */
+.sidebar {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  width: 240px;
+  height: calc(100vh - 40px);
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(18px);
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.sidebar h4 {
+  margin-bottom: 20px;
+}
+
+.sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 12px;
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background: rgba(6,182,212,0.25);
+  transform: translateX(6px);
+}
+
+.sidebar a.active {
+  background: rgba(6,182,212,0.35);
+  box-shadow: 0 0 15px rgba(6,182,212,0.6);
+}
+
+/* MAIN */
+.main {
+  margin-left: 280px;
+  padding: 40px;
+}
+
+/* CHAT CONTAINER */
+.chat-container {
+  background: rgba(255,255,255,0.07);
+  backdrop-filter: blur(14px);
+  border-radius: 18px;
+  padding: 25px;
+  height: 65vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* CHAT MESSAGES */
+.chat-body {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+.message {
+  max-width: 65%;
+  padding: 12px 16px;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+
+.message.admin {
+  background: rgba(255,255,255,0.15);
+}
+
+.message.client {
+  background: linear-gradient(135deg,#2563eb,#3b82f6);
+  margin-left: auto;
+}
+
+/* INPUT */
+.chat-input {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.chat-input input {
+  flex: 1;
+  border-radius: 10px;
+  border: none;
+  padding: 12px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+  <h4>Client Panel</h4>
+
+  <a href="client-dashboard.html">
+    <i class="fa-solid fa-house"></i> Dashboard
+  </a>
+
+  <a href="client-projects.html">
+    <i class="fa-solid fa-folder"></i> Projects
+  </a>
+
+  <a class="active" href="#">
+    <i class="fa-solid fa-message"></i> Messages
+  </a>
+
+  <a href="invoice.html">
+    <i class="fa-solid fa-file-invoice"></i> Invoices
+  </a>
+
+  <a href="../public/index.html">
+    <i class="fa-solid fa-right-from-bracket"></i> Logout
+  </a>
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+<h2>Messages</h2>
+<p class="opacity-75">Conversation with WebCraft Studio</p>
+
+<div class="chat-container">
+
+  <div class="chat-body">
+
+    <div class="message admin">
+      Hello! Your homepage design is ready for review.
+    </div>
+
+    <div class="message client">
+      Nice 👍 Can you share the preview?
+    </div>
+
+    <div class="message admin">
+      Uploading it now. Please check in a moment.
+    </div>
+
+  </div>
+
+  <div class="chat-input">
+    <input class="form-control" placeholder="Type your message...">
+    <button class="btn btn-primary">Send</button>
+  </div>
+
+</div>
+
+</div>
+
+</body>
+</html>
